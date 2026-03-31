@@ -1,0 +1,5 @@
+{
+  "name": "NEON_SERPENT_OS",
+  "description": "A cryptic, glitch-art interface combining a snake game, synthetic audio player, and AI visual generator.",
+  "requestFramePermissions": []
+}
